@@ -98,15 +98,15 @@ const rowSvg = rows.map((row, i) => {
   const tileX = PAD;
   const tileY = y + 6;
   const glyph = icon
-    ? `<g transform="translate(${tileX + 4} ${tileY + 4}) scale(0.8333)"><path fill="#6aa9e8" d="${icon.d}"/></g>`
-    : `<circle cx="${tileX + 14}" cy="${tileY + 14}" r="5" fill="#6aa9e8"/>`;
+    ? `<g transform="translate(${tileX + 4} ${tileY + 4}) scale(0.8333)"><path fill="#4493f8" d="${icon.d}"/></g>`
+    : `<circle cx="${tileX + 14}" cy="${tileY + 14}" r="5" fill="#4493f8"/>`;
   return `
   <g>
-    <rect x="${tileX}" y="${tileY}" width="28" height="28" rx="8" fill="#15243b" stroke="#1f3a5f"/>
+    <rect x="${tileX}" y="${tileY}" width="28" height="28" rx="8" fill="#161b22" stroke="#3d444d"/>
     ${glyph}
     <text x="${TRACK_X}" y="${y + 20}" class="n">${esc(row.name)}</text>
     <text x="${W - PAD}" y="${y + 20}" class="p" text-anchor="end">${fmtPct(row.pct)}</text>
-    <rect x="${TRACK_X}" y="${y + 28}" width="${TRACK_W}" height="6" rx="3" fill="#1a2840"/>
+    <rect x="${TRACK_X}" y="${y + 28}" width="${TRACK_W}" height="6" rx="3" fill="#262c34"/>
     <rect x="${TRACK_X}" y="${y + 28}" width="${barW.toFixed(2)}" height="6" rx="3" fill="url(#bar)"/>
   </g>`;
 }).join("");
@@ -118,28 +118,30 @@ const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" wid
 <desc>${esc(`Share of code by language across ${repoCount} public repositories for ${login}, from GitHub language statistics.`)}</desc>
 <defs>
   <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
-    <stop offset="0" stop-color="#16294a"/>
-    <stop offset="1" stop-color="#101b2d"/>
+    <stop offset="0" stop-color="#0d1117"/>
+    <stop offset="1" stop-color="#0d1117"/>
   </linearGradient>
   <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
-    <stop offset="0" stop-color="#2d6aa8"/>
-    <stop offset="1" stop-color="#8cc4f5"/>
+    <stop offset="0" stop-color="#0f8ef1"/>
+    <stop offset="1" stop-color="#70b7ff"/>
   </linearGradient>
+  <radialGradient id="glow" gradientUnits="userSpaceOnUse" cx="${W}" cy="0" r="460"><stop offset="0" stop-color="#4493f8" stop-opacity="0.06"/><stop offset="1" stop-color="#4493f8" stop-opacity="0"/></radialGradient>
 </defs>
 <style>
   * {cursor: default; pointer-events: none;}
-  .k{font:600 11px -apple-system,"Segoe UI",Helvetica,Arial,sans-serif;letter-spacing:2px;fill:#6aa9e8}
-  .t{font:600 18px -apple-system,"Segoe UI",Helvetica,Arial,sans-serif;fill:#cfe0f5}
-  .s{font:400 12px -apple-system,"Segoe UI",Helvetica,Arial,sans-serif;fill:#7f9bbd}
-  .n{font:600 14px -apple-system,"Segoe UI",Helvetica,Arial,sans-serif;fill:#cfe0f5}
-  .p{font:600 14px -apple-system,"Segoe UI",Helvetica,Arial,sans-serif;fill:#8cc4f5;font-variant-numeric:tabular-nums}
-  .f{font:400 11px -apple-system,"Segoe UI",Helvetica,Arial,sans-serif;fill:#7f9bbd}
+  .k{font:600 11px -apple-system,"Segoe UI",Helvetica,Arial,sans-serif;letter-spacing:2px;fill:#4493f8}
+  .t{font:600 18px -apple-system,"Segoe UI",Helvetica,Arial,sans-serif;fill:#f0f6fc}
+  .s{font:400 12px -apple-system,"Segoe UI",Helvetica,Arial,sans-serif;fill:#9198a1}
+  .n{font:600 14px -apple-system,"Segoe UI",Helvetica,Arial,sans-serif;fill:#f0f6fc}
+  .p{font:600 14px -apple-system,"Segoe UI",Helvetica,Arial,sans-serif;fill:#70b7ff;font-variant-numeric:tabular-nums}
+  .f{font:400 11px -apple-system,"Segoe UI",Helvetica,Arial,sans-serif;fill:#9198a1}
 </style>
-<rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="14" fill="url(#bg)" stroke="#1f3a5f"/>
+<rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="14" fill="url(#bg)" stroke="#3d444d"/>
+<rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="14" fill="url(#glow)"/>
 <text x="${PAD}" y="34" class="k">PROGRAMMING LANGUAGES</text>
 <text x="${PAD}" y="62" class="t">Language share across ${repoCount} public repositor${repoCount === 1 ? "y" : "ies"}</text>
 <text x="${PAD}" y="82" class="s">@${esc(login)} · measured from GitHub language statistics</text>
-<line x1="${PAD}" y1="${HEADER - 8}" x2="${W - PAD}" y2="${HEADER - 8}" stroke="#1f3a5f"/>
+<line x1="${PAD}" y1="${HEADER - 8}" x2="${W - PAD}" y2="${HEADER - 8}" stroke="#262c34"/>
 ${rowSvg}
 <text x="${PAD}" y="${H - 18}" class="f">Percentages are shares of code bytes reported by GitHub. Updated ${today}.</text>
 </svg>

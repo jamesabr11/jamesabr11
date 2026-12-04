@@ -78,15 +78,15 @@ const height = legendY + 14 + PAD - 4;
 
 // Theme: GITSKINS navy background with blue intensity levels.
 const COLORS = {
-  bg: "#101b2d",
-  border: "#1f3a5f",
-  text: "#cfe0f5",
-  muted: "#7f9bbd",
-  NONE: "#1a2840",
-  FIRST_QUARTILE: "#1f4370",
-  SECOND_QUARTILE: "#2d6aa8",
-  THIRD_QUARTILE: "#4a9ae0",
-  FOURTH_QUARTILE: "#8cc4f5",
+  bg: "#0d1117",
+  border: "#3d444d",
+  text: "#f0f6fc",
+  muted: "#9198a1",
+  NONE: "#161b22",
+  FIRST_QUARTILE: "#13345e",
+  SECOND_QUARTILE: "#1f5fa8",
+  THIRD_QUARTILE: "#4493f8",
+  FOURTH_QUARTILE: "#70b7ff",
 };
 const LEVEL_ORDER = ["NONE", "FIRST_QUARTILE", "SECOND_QUARTILE", "THIRD_QUARTILE", "FOURTH_QUARTILE"];
 
@@ -147,7 +147,9 @@ const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${width} ${hei
   .s{font:400 12px -apple-system,"Segoe UI",Helvetica,Arial,sans-serif;fill:${COLORS.muted}}
   .m,.d,.l{font:400 10px -apple-system,"Segoe UI",Helvetica,Arial,sans-serif;fill:${COLORS.muted}}
 </style>
+<defs><radialGradient id="glow" gradientUnits="userSpaceOnUse" cx="${width}" cy="0" r="460"><stop offset="0" stop-color="#4493f8" stop-opacity="0.06"/><stop offset="1" stop-color="#4493f8" stop-opacity="0"/></radialGradient></defs>
 <rect x="0.5" y="0.5" width="${width - 1}" height="${height - 1}" rx="14" fill="${COLORS.bg}" stroke="${COLORS.border}"/>
+<rect x="0.5" y="0.5" width="${width - 1}" height="${height - 1}" rx="14" fill="url(#glow)"/>
 <text x="${PAD}" y="34" class="t">${total.toLocaleString("en-US")} contribution${plural} in the past year</text>
 <text x="${PAD}" y="56" class="s">@${esc(login)} · GitHub contribution activity</text>
 ${monthLabels.join("\n")}
