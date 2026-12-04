@@ -21,57 +21,17 @@
 
 ## SELECTED PROJECTS
 
-### 01 / WorkSafeBC Mileage Claim Validator
-<sub>INDUSTRY-SPONSORED STUDENT PROJECT (ISSP) · SEPTEMBER 2026 – PRESENT</sub>
+### 01 / <ins><a href="https://github.com/jamesabr11/WorkSafeBC-Mileage-Claim-Validator-Public">WorkSafeBC Mileage Claim Validator</a></ins>
 
-Developing a web application that checks employee mileage claims against WorkSafeBC travel policies and helps catch missing or inconsistent information before submission.
+Web application that checks employee mileage claims against WorkSafeBC travel policies and helps catch missing or inconsistent information before submission.
 
-- Built backend claim validation with **Node.js, Express, TypeScript, and Zod**, including policy rules, structured errors, and warnings.
-- Integrated **Google Places API** for address autocomplete and **Google Address Validation API** for address verification and standardization.
-- Used **Google Routes API** to calculate travel distances and **Google Maps JavaScript API** to display outbound and return routes, markers, and colour-coded paths.
-- Added dynamic travel stops, One Way and Round Trip support, input safeguards, and unsaved-work warnings.
+### 02 / <ins><a href="https://github.com/jamesabr11/Brightlink-Scoreboard-Application">Sports Broadcast Graphics System</a></ins>
 
-<p>
-  <img src="https://img.shields.io/badge/TypeScript-101b2d?style=flat-square&logo=typescript&logoColor=6ba7e8" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Node.js-101b2d?style=flat-square&logo=nodedotjs&logoColor=83c98b" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Express.js-101b2d?style=flat-square&logo=express&logoColor=ffffff" alt="Express.js" />
-  <img src="https://img.shields.io/badge/React-101b2d?style=flat-square&logo=react&logoColor=61dafb" alt="React" />
-  <img src="https://img.shields.io/badge/Zod-101b2d?style=flat-square&logo=zod&logoColor=white" alt="Zod" />
-  <img src="https://img.shields.io/badge/Google_APIs-101b2d?style=flat-square&logo=googlemaps&logoColor=8ab4f8" alt="Google APIs" />
-</p>
+Browser-based basketball scoreboard with an operator control panel and synchronized public display for real-time game updates.
 
-### 02 / Sports Broadcast Graphics System
-<sub>BROWSER-BASED SCOREBOARD · MAY 2026 – PRESENT</sub>
+### 03 / <ins><a href="https://github.com/jamesabr11/ai-appointment-booking-assistant-">Barbershop AI Booking Assistant</a></ins>
 
-Built a browser-based basketball scoreboard with an operator control panel and synchronized public display for real-time game updates.
-
-- Implemented scoring, game and shot clocks, quarters, overtime, fouls, timeouts, possession tracking, and customizable themes and layouts.
-- Added game history, statistics tracking, CSV exports, and saved configurations.
-- Used **Zustand** for state management and the **BroadcastChannel API** to synchronize the operator interface with the display.
-
-<p>
-  <img src="https://img.shields.io/badge/React_19-101b2d?style=flat-square&logo=react&logoColor=61dafb" alt="React 19" />
-  <img src="https://img.shields.io/badge/TypeScript-101b2d?style=flat-square&logo=typescript&logoColor=6ba7e8" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Vite-101b2d?style=flat-square&logo=vite&logoColor=bd93f9" alt="Vite" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-101b2d?style=flat-square&logo=tailwindcss&logoColor=38bdf8" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/Zustand-101b2d?style=flat-square&logoColor=ffffff" alt="Zustand" />
-</p>
-
-### 03 / Barbershop AI Booking Assistant
-<sub>TEAM PROJECT · MARCH 2026 – MAY 2026</sub>
-
-Collaborated on an AI-powered voice assistant that handles incoming calls, gathers appointment details through natural conversation, and manages bookings in a SQL database.
-
-- Integrated **OpenAI Realtime API** and **Twilio Voice API** to connect conversational AI with phone calls and appointment scheduling.
-- Developed a locally hosted administration application with create, read, update, and delete (CRUD) functionality.
-- Worked in a six-person Agile team using Git, GitHub, feature branches, pull requests, and code reviews.
-
-<p>
-  <img src="https://img.shields.io/badge/Python-101b2d?style=flat-square&logo=python&logoColor=83b5e8" alt="Python" />
-  <img src="https://img.shields.io/badge/SQL-101b2d?style=flat-square&logoColor=ffffff" alt="SQL" />
-  <img src="https://img.shields.io/badge/OpenAI_Realtime_API-101b2d?style=flat-square&logo=openai&logoColor=ffffff" alt="OpenAI Realtime API" />
-  <img src="https://img.shields.io/badge/Twilio_Voice_API-101b2d?style=flat-square&logo=twilio&logoColor=f22f46" alt="Twilio Voice API" />
-</p>
+AI-powered voice assistant that handles incoming calls, gathers appointment details through natural conversation, and manages bookings in a SQL database.
 
 ---
 
