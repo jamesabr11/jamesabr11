@@ -75,8 +75,6 @@ Collaborated on an AI-powered voice assistant that handles incoming calls, gathe
 
 ---
 
-## TECHNOLOGIES
-
 ### LANGUAGES
 
 <p>
@@ -92,38 +90,24 @@ Collaborated on an AI-powered voice assistant that handles incoming calls, gathe
 
 ### FRAMEWORKS, LIBRARIES & RUNTIME
 
-<p align="center">
-  <img src="./assets/tech-icons/react.svg" width="40" height="40" alt="React" title="React" /> <b>React</b>&emsp;
-  <img src="./assets/tech-icons/nodejs.svg" width="40" height="40" alt="Node.js" title="Node.js" /> <b>Node.js</b>&emsp;
-  <img src="./assets/tech-icons/express.svg" width="40" height="40" alt="Express.js" title="Express.js" /> <b>Express.js</b>&emsp;
-  <img src="./assets/tech-icons/flask.svg" width="40" height="40" alt="Flask" title="Flask" /> <b>Flask</b>&emsp;
-  <img src="./assets/tech-icons/tailwindcss.svg" width="40" height="40" alt="Tailwind CSS" title="Tailwind CSS" /> <b>Tailwind CSS</b>&emsp;
-  <b>Zustand</b>&emsp;
-  <img src="./assets/tech-icons/vite.svg" width="40" height="40" alt="Vite" title="Vite" /> <b>Vite</b>&emsp;
-  <img src="./assets/tech-icons/zod.svg" width="40" height="40" alt="Zod" title="Zod" /> <b>Zod</b>&emsp;
-</p>
-
-### APIs & DATABASES
-
-<p align="center">
-  <b>OpenAI Realtime API</b>&emsp;
-  <b>Twilio Voice API</b>&emsp;
-  <img src="./assets/tech-icons/googlemaps.svg" width="40" height="40" alt="Google Places API" title="Google Places API" /> <b>Google Places API</b>&emsp;
-  <img src="./assets/tech-icons/googlemaps.svg" width="40" height="40" alt="Google Address Validation API" title="Google Address Validation API" /> <b>Google Address Validation API</b>&emsp;
-  <img src="./assets/tech-icons/googlemaps.svg" width="40" height="40" alt="Google Maps JavaScript API" title="Google Maps JavaScript API" /> <b>Google Maps JavaScript API</b>&emsp;
-  <img src="./assets/tech-icons/googlemaps.svg" width="40" height="40" alt="Google Routes API" title="Google Routes API" /> <b>Google Routes API</b>&emsp;
-  <b>REST APIs</b>&emsp;
-  <img src="./assets/tech-icons/mongodb.svg" width="40" height="40" alt="MongoDB" title="MongoDB" /> <b>MongoDB</b>&emsp;
-  <b>DynamoDB</b>&emsp;
+<p>
+  <img src="https://img.shields.io/badge/React-101b2d?style=flat-square&logo=react&logoColor=61dafb" alt="React" />
+  <img src="https://img.shields.io/badge/Node.js-101b2d?style=flat-square&logo=nodedotjs&logoColor=83c98b" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Express.js-101b2d?style=flat-square&logo=express&logoColor=ffffff" alt="Express.js" />
+  <img src="https://img.shields.io/badge/Flask-101b2d?style=flat-square&logo=flask&logoColor=ffffff" alt="Flask" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-101b2d?style=flat-square&logo=tailwindcss&logoColor=38bdf8" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/Zustand-101b2d?style=flat-square&logoColor=ffffff" alt="Zustand" />
+  <img src="https://img.shields.io/badge/Vite-101b2d?style=flat-square&logo=vite&logoColor=bd93f9" alt="Vite" />
+  <img src="https://img.shields.io/badge/Zod-101b2d?style=flat-square&logo=zod&logoColor=ffffff" alt="Zod" />
 </p>
 
 ### AI-ASSISTED DEVELOPMENT
 
-<p align="center">
-  <img src="./assets/tech-icons/claude.svg" width="40" height="40" alt="Claude Code" title="Claude Code" /> <b>Claude Code</b>&emsp;
-  <b>OpenAI Codex</b>&emsp;
-  <img src="./assets/tech-icons/githubcopilot.svg" width="40" height="40" alt="GitHub Copilot" title="GitHub Copilot" /> <b>GitHub Copilot</b>&emsp;
-  <img src="./assets/tech-icons/cursor.svg" width="40" height="40" alt="Cursor" title="Cursor" /> <b>Cursor</b>&emsp;
+<p>
+  <img src="https://img.shields.io/badge/Claude_Code-101b2d?style=flat-square&logo=anthropic&logoColor=d9b89a" alt="Claude Code" />
+  <img src="https://img.shields.io/badge/OpenAI_Codex-101b2d?style=flat-square&logo=openai&logoColor=ffffff" alt="OpenAI Codex" />
+  <img src="https://img.shields.io/badge/GitHub_Copilot-101b2d?style=flat-square&logo=githubcopilot&logoColor=ffffff" alt="GitHub Copilot" />
+  <img src="https://img.shields.io/badge/Cursor-101b2d?style=flat-square&logo=cursor&logoColor=ffffff" alt="Cursor" />
 </p>
 
 ## GITHUB ACTIVITY
