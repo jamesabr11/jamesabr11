@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="430" viewBox="0 0 1200 430" role="img" aria-labelledby="title desc">
+  <title id="title">James Abramski — Gitskins engineering profile</title>
+  <desc id="desc">A dark navy technical profile banner with a fine grid, blue orbital globe, and engineering profile typography.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#080d18"/>
+      <stop offset="0.58" stop-color="#0a1222"/>
+      <stop offset="1" stop-color="#101a2d"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#21446d" stop-opacity=".1"/>
+      <stop offset=".52" stop-color="#6da8e8" stop-opacity=".78"/>
+      <stop offset="1" stop-color="#8e82d8" stop-opacity=".24"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="72%" cy="49%" r="48%">
+      <stop offset="0" stop-color="#234a7a" stop-opacity=".32"/>
+      <stop offset=".62" stop-color="#142746" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#0a1222" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="sphere" cx="38%" cy="34%" r="72%">
+      <stop offset="0" stop-color="#142d4b" stop-opacity=".88"/>
+      <stop offset=".72" stop-color="#0b172a" stop-opacity=".95"/>
+      <stop offset="1" stop-color="#07101d" stop-opacity=".98"/>
+    </radialGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#7590b5" stroke-opacity=".085" stroke-width="1"/>
+    </pattern>
+    <pattern id="microgrid" width="9" height="9" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r=".6" fill="#8ba7cb" fill-opacity=".12"/>
+    </pattern>
+    <clipPath id="globeClip"><circle cx="905" cy="213" r="158"/></clipPath>
+    <filter id="softGlow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="5"/>
+    </filter>
+  </defs>
+
+  <!-- Frame and atmosphere -->
+  <rect width="1200" height="430" rx="22" fill="url(#bg)"/>
+  <rect width="1200" height="430" rx="22" fill="url(#glow)"/>
+  <rect width="1200" height="430" rx="22" fill="url(#grid)"/>
+  <rect x="1" y="1" width="1198" height="428" rx="21" fill="none" stroke="#29476e" stroke-opacity=".72"/>
+  <path d="M28 74H1172" stroke="#7894b8" stroke-opacity=".13"/>
+  <path d="M28 378H1172" stroke="#7894b8" stroke-opacity=".23"/>
+
+  <!-- Header rail -->
+  <text x="48" y="45" fill="#a9bad3" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="3.4">GITSKINS</text>
+  <text x="151" y="45" fill="#526987" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">/</text>
+  <text x="170" y="45" fill="#8298b8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="2.1">ENGINEERING PROFILE</text>
+  <text x="1150" y="45" text-anchor="end" fill="#8298b8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">@JAMESABR11</text>
+  <circle cx="1120" cy="41" r="3" fill="#69a9e8"/>
+  <circle cx="1120" cy="41" r="7" fill="#69a9e8" fill-opacity=".14"/>
+
+  <!-- Left identity -->
+  <text x="54" y="139" fill="#6f9bc9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="3.2">COMPUTER INFORMATION TECHNOLOGY</text>
+  <text x="49" y="217" fill="#f0f5ff" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="68" letter-spacing="-2.4">JAMES</text>
+  <text x="49" y="282" fill="#d9e5f5" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="68" letter-spacing="-2.4">ABRAMSKI<span fill="#6aa9e8">.</span></text>
+  <rect x="54" y="307" width="48" height="3" rx="1.5" fill="#67a6e5"/>
+  <text x="116" y="316" fill="#9eafc8" font-family="Arial, Helvetica, sans-serif" font-size="16">Building practical software, systems &amp; automation.</text>
+
+  <!-- Focus tags -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1.2">
+    <rect x="54" y="341" width="116" height="23" rx="4" fill="#12233a" stroke="#294c73"/>
+    <text x="112" y="356" text-anchor="middle" fill="#a9c4e5">DEVELOPMENT</text>
+    <rect x="180" y="341" width="81" height="23" rx="4" fill="#12233a" stroke="#294c73"/>
+    <text x="220.5" y="356" text-anchor="middle" fill="#a9c4e5">CLOUD</text>
+    <rect x="271" y="341" width="110" height="23" rx="4" fill="#12233a" stroke="#294c73"/>
+    <text x="326" y="356" text-anchor="middle" fill="#a9c4e5">CYBERSECURITY</text>
+  </g>
+
+  <!-- Digital globe -->
+  <circle cx="905" cy="213" r="181" fill="#244d7b" fill-opacity=".12" filter="url(#softGlow)"/>
+  <circle cx="905" cy="213" r="166" fill="none" stroke="#355a84" stroke-opacity=".4" stroke-width="1"/>
+  <circle cx="905" cy="213" r="158" fill="url(#sphere)" stroke="#5279a7" stroke-opacity=".54" stroke-width="1.2"/>
+  <g clip-path="url(#globeClip)">
+    <rect x="740" y="48" width="330" height="330" fill="url(#microgrid)"/>
+    <ellipse cx="905" cy="213" rx="75" ry="158" fill="none" stroke="#6e93bf" stroke-opacity=".26"/>
+    <ellipse cx="905" cy="213" rx="127" ry="158" fill="none" stroke="#6e93bf" stroke-opacity=".19"/>
+    <path d="M747 213H1063M763 151Q905 190 1047 151M763 275Q905 236 1047 275" fill="none" stroke="#6e93bf" stroke-opacity=".22"/>
+    <path d="M905 55V371" stroke="#6e93bf" stroke-opacity=".14"/>
+    <!-- Abstract network landmasses -->
+    <g fill="#8cb5df" fill-opacity=".72">
+      <circle cx="826" cy="125" r="2.1"/><circle cx="838" cy="116" r="1.8"/><circle cx="850" cy="123" r="1.7"/><circle cx="861" cy="135" r="2"/>
+      <circle cx="814" cy="146" r="1.7"/><circle cx="826" cy="151" r="2"/><circle cx="840" cy="148" r="1.8"/><circle cx="853" cy="158" r="2"/><circle cx="868" cy="151" r="1.7"/>
+      <circle cx="808" cy="169" r="2"/><circle cx="821" cy="176" r="1.8"/><circle cx="836" cy="169" r="2.1"/><circle cx="850" cy="180" r="1.7"/>
+      <circle cx="817" cy="194" r="1.8"/><circle cx="831" cy="199" r="2"/><circle cx="844" cy="193" r="1.6"/><circle cx="855" cy="210" r="2"/>
+      <circle cx="867" cy="225" r="1.7"/><circle cx="881" cy="234" r="2"/><circle cx="890" cy="249" r="1.8"/><circle cx="878" cy="264" r="2"/>
+      <circle cx="954" cy="126" r="1.7"/><circle cx="967" cy="139" r="2"/><circle cx="981" cy="145" r="1.7"/><circle cx="972" cy="159" r="2"/>
+      <circle cx="947" cy="170" r="1.8"/><circle cx="960" cy="182" r="2"/><circle cx="978" cy="184" r="1.7"/><circle cx="991" cy="198" r="2"/>
+      <circle cx="956" cy="206" r="1.8"/><circle cx="971" cy="219" r="2.1"/><circle cx="986" cy="223" r="1.7"/><circle cx="1001" cy="232" r="2"/>
+      <circle cx="933" cy="253" r="1.7"/><circle cx="947" cy="263" r="2"/><circle cx="962" cy="270" r="1.8"/><circle cx="978" cy="280" r="2"/>
+      <circle cx="915" cy="293" r="1.8"/><circle cx="929" cy="304" r="2"/><circle cx="945" cy="311" r="1.7"/>
+    </g>
+    <g fill="none" stroke="#7eb4ea" stroke-opacity=".65" stroke-width="1">
+      <path d="M808 169L821 176L836 169L850 180L868 151"/>
+      <path d="M817 194L831 199L844 193L855 210L867 225L881 234"/>
+      <path d="M947 170L960 182L978 184L991 198L1001 232"/>
+      <path d="M933 253L947 263L962 270L978 280"/>
+    </g>
+    <g fill="#a6d4ff">
+      <circle cx="836" cy="169" r="3.2"/><circle cx="836" cy="169" r="7" fill-opacity=".15"/>
+      <circle cx="960" cy="182" r="3"/><circle cx="960" cy="182" r="7" fill-opacity=".15"/>
+      <circle cx="947" cy="263" r="3"/><circle cx="947" cy="263" r="7" fill-opacity=".15"/>
+    </g>
+  </g>
+  <!-- Orbital arcs and telemetry -->
+  <path d="M781 106A174 174 0 0 1 885 42" fill="none" stroke="#659bd2" stroke-width="1.3" stroke-linecap="round"/>
+  <path d="M944 43A174 174 0 0 1 1075 119" fill="none" stroke="#8b83d1" stroke-opacity=".78" stroke-width="1.3" stroke-linecap="round"/>
+  <path d="M1080 266A174 174 0 0 1 1028 341" fill="none" stroke="#659bd2" stroke-opacity=".72" stroke-width="1.3" stroke-linecap="round"/>
+  <path d="M780 302A174 174 0 0 1 759 245" fill="none" stroke="#659bd2" stroke-opacity=".5" stroke-width="1.3" stroke-linecap="round"/>
+  <path d="M718 214H756M1055 214H1092" stroke="#6093c9" stroke-opacity=".35"/>
+  <circle cx="905" cy="31" r="2" fill="#79b6ee"/>
+  <circle cx="1088" cy="213" r="2" fill="#79b6ee"/>
+  <circle cx="905" cy="395" r="2" fill="#79b6ee"/>
+
+  <!-- Footer rail -->
+  <text x="50" y="404" fill="#7188a8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1.8">BCIT  /  COMPUTER INFORMATION TECHNOLOGY</text>
+  <text x="1150" y="404" text-anchor="end" fill="#7188a8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1.8">BUILD · LEARN · ITERATE</text>
+</svg>
