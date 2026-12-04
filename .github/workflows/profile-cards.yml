@@ -18,7 +18,7 @@ jobs:
       - name: Generate live profile cards
         uses: seijikohara/profile-cards-action@v1
         with:
-          github-token: ${{ secrets.GITHUB_TOKEN }}
+          github-token: ${{ secrets.PROFILE_TOKEN || secrets.GITHUB_TOKEN }}
           username: jamesabr11
           cards: overview,momentum
           output-dir: assets/profile-cards
