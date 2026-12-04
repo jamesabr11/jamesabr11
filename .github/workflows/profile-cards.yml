@@ -1,0 +1,29 @@
+name: Refresh GITSKINS Profile Cards
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "23 6 * * *"
+
+permissions:
+  contents: write
+
+jobs:
+  profile-cards:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out profile repository
+        uses: actions/checkout@v7
+
+      - name: Generate live profile cards
+        uses: seijikohara/profile-cards-action@v1
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          username: jamesabr11
+          cards: overview,languages,contributions,momentum
+          output-dir: assets/profile-cards
+          themes: dark
+          palette: blue
+          language-limit: 8
+          commit: true
+          commit-message: "chore(profile): refresh GITSKINS profile cards [skip ci]"
