@@ -27,7 +27,7 @@ Web application that checks employee mileage claims against WorkSafeBC travel po
 
 ### 02 / <ins><a href="https://github.com/jamesabr11/Football-Scoreboard-Application">Sports Broadcast Graphics System</a></ins>
 
-Browser-based basketball scoreboard with an operator control panel and synchronized public display for real-time game updates.
+Browser-based football scoreboard with an operator control panel and synchronized public display for real-time game updates.
 
 ### 03 / <ins><a href="https://github.com/jamesabr11/ai-appointment-booking-assistant-">Barbershop AI Booking Assistant</a></ins>
 
