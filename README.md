@@ -79,15 +79,15 @@ Collaborated on an AI-powered voice assistant that handles incoming calls, gathe
 
 ### LANGUAGES
 
-<p align="center">
-  <img src="./assets/tech-icons/python.svg" width="40" height="40" alt="Python" title="Python" /> <b>Python</b>&emsp;
-  <img src="./assets/tech-icons/typescript.svg" width="40" height="40" alt="TypeScript" title="TypeScript" /> <b>TypeScript</b>&emsp;
-  <img src="./assets/tech-icons/javascript.svg" width="40" height="40" alt="JavaScript" title="JavaScript" /> <b>JavaScript</b>&emsp;
-  <img src="./assets/tech-icons/html5.svg" width="40" height="40" alt="HTML5" title="HTML5" /> <b>HTML5</b>&emsp;
-  <img src="./assets/tech-icons/css3.svg" width="40" height="40" alt="CSS3" title="CSS3" /> <b>CSS3</b>&emsp;
-  <b>SQL</b>&emsp;
-  <img src="./assets/tech-icons/bash.svg" width="40" height="40" alt="Bash" title="Bash" /> <b>Bash</b>&emsp;
-  <img src="./assets/tech-icons/r.svg" width="40" height="40" alt="R" title="R" /> <b>R</b>&emsp;
+<p>
+  <img src="https://img.shields.io/badge/Python-101b2d?style=flat-square&logo=python&logoColor=83b5e8" alt="Python" />
+  <img src="https://img.shields.io/badge/TypeScript-101b2d?style=flat-square&logo=typescript&logoColor=6ba7e8" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/JavaScript-101b2d?style=flat-square&logo=javascript&logoColor=f0db4f" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/HTML5-101b2d?style=flat-square&logo=html5&logoColor=e34f26" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-101b2d?style=flat-square&logo=css3&logoColor=1572b6" alt="CSS3" />
+  <img src="https://img.shields.io/badge/SQL-101b2d?style=flat-square&logoColor=ffffff" alt="SQL" />
+  <img src="https://img.shields.io/badge/Bash-101b2d?style=flat-square&logo=gnubash&logoColor=ffffff" alt="Bash" />
+  <img src="https://img.shields.io/badge/R-101b2d?style=flat-square&logo=r&logoColor=276dc3" alt="R" />
 </p>
 
 ### FRAMEWORKS, LIBRARIES & RUNTIME
