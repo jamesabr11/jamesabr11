@@ -87,6 +87,5 @@ AI-powered voice assistant that handles incoming calls, gathers appointment deta
 ---
 
 <div align="center">
-  <sub>JAMES ABRAMSKI · GITSKINS / ENGINEERING PROFILE</sub><br />
-  <sub>BUILD WITH PURPOSE. KEEP GETTING BETTER.</sub>
+  <sub>JAMES ABRAMSKI · PROFILE</sub><br />
 </div>
