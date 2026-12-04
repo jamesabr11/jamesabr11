@@ -38,36 +38,36 @@ AI-powered voice assistant that handles incoming calls, gathers appointment deta
 ### LANGUAGES
 
 <p>
-  <img src="https://img.shields.io/badge/Python-101b2d?style=flat-square&logo=python&logoColor=83b5e8" alt="Python" />
-  <img src="https://img.shields.io/badge/TypeScript-101b2d?style=flat-square&logo=typescript&logoColor=6ba7e8" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/JavaScript-101b2d?style=flat-square&logo=javascript&logoColor=f0db4f" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/HTML5-101b2d?style=flat-square&logo=html5&logoColor=e34f26" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-101b2d?style=flat-square&logo=css3&logoColor=1572b6" alt="CSS3" />
-  <img src="https://img.shields.io/badge/SQL-101b2d?style=flat-square&logoColor=ffffff" alt="SQL" />
-  <img src="https://img.shields.io/badge/Bash-101b2d?style=flat-square&logo=gnubash&logoColor=ffffff" alt="Bash" />
-  <img src="https://img.shields.io/badge/R-101b2d?style=flat-square&logo=r&logoColor=276dc3" alt="R" />
+  <a href="#"><img src="https://img.shields.io/badge/Python-101b2d?style=flat-square&logo=python&logoColor=83b5e8" alt="Python" /></a>
+  <a href="#"><img src="https://img.shields.io/badge/TypeScript-101b2d?style=flat-square&logo=typescript&logoColor=6ba7e8" alt="TypeScript" /></a>
+  <a href="#"><img src="https://img.shields.io/badge/JavaScript-101b2d?style=flat-square&logo=javascript&logoColor=f0db4f" alt="JavaScript" /></a>
+  <a href="#"><img src="https://img.shields.io/badge/HTML5-101b2d?style=flat-square&logo=html5&logoColor=e34f26" alt="HTML5" /></a>
+  <a href="#"><img src="https://img.shields.io/badge/CSS3-101b2d?style=flat-square&logo=css3&logoColor=1572b6" alt="CSS3" /></a>
+  <a href="#"><img src="https://img.shields.io/badge/SQL-101b2d?style=flat-square&logoColor=ffffff" alt="SQL" /></a>
+  <a href="#"><img src="https://img.shields.io/badge/Bash-101b2d?style=flat-square&logo=gnubash&logoColor=ffffff" alt="Bash" /></a>
+  <a href="#"><img src="https://img.shields.io/badge/R-101b2d?style=flat-square&logo=r&logoColor=276dc3" alt="R" /></a>
 </p>
 
 ### FRAMEWORKS, LIBRARIES & RUNTIME
 
 <p>
-  <img src="https://img.shields.io/badge/React-101b2d?style=flat-square&logo=react&logoColor=61dafb" alt="React" />
-  <img src="https://img.shields.io/badge/Node.js-101b2d?style=flat-square&logo=nodedotjs&logoColor=83c98b" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Express.js-101b2d?style=flat-square&logo=express&logoColor=ffffff" alt="Express.js" />
-  <img src="https://img.shields.io/badge/Flask-101b2d?style=flat-square&logo=flask&logoColor=ffffff" alt="Flask" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-101b2d?style=flat-square&logo=tailwindcss&logoColor=38bdf8" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/Zustand-101b2d?style=flat-square&logoColor=ffffff" alt="Zustand" />
-  <img src="https://img.shields.io/badge/Vite-101b2d?style=flat-square&logo=vite&logoColor=bd93f9" alt="Vite" />
-  <img src="https://img.shields.io/badge/Zod-101b2d?style=flat-square&logo=zod&logoColor=ffffff" alt="Zod" />
+  <a href="#"><img src="https://img.shields.io/badge/React-101b2d?style=flat-square&logo=react&logoColor=61dafb" alt="React" /></a>
+  <a href="#"><img src="https://img.shields.io/badge/Node.js-101b2d?style=flat-square&logo=nodedotjs&logoColor=83c98b" alt="Node.js" /></a>
+  <a href="#"><img src="https://img.shields.io/badge/Express.js-101b2d?style=flat-square&logo=express&logoColor=ffffff" alt="Express.js" /></a>
+  <a href="#"><img src="https://img.shields.io/badge/Flask-101b2d?style=flat-square&logo=flask&logoColor=ffffff" alt="Flask" /></a>
+  <a href="#"><img src="https://img.shields.io/badge/Tailwind_CSS-101b2d?style=flat-square&logo=tailwindcss&logoColor=38bdf8" alt="Tailwind CSS" /></a>
+  <a href="#"><img src="https://img.shields.io/badge/Zustand-101b2d?style=flat-square&logoColor=ffffff" alt="Zustand" /></a>
+  <a href="#"><img src="https://img.shields.io/badge/Vite-101b2d?style=flat-square&logo=vite&logoColor=bd93f9" alt="Vite" /></a>
+  <a href="#"><img src="https://img.shields.io/badge/Zod-101b2d?style=flat-square&logo=zod&logoColor=ffffff" alt="Zod" /></a>
 </p>
 
 ### AI-ASSISTED DEVELOPMENT
 
 <p>
-  <img src="https://img.shields.io/badge/Claude_Code-101b2d?style=flat-square&logo=anthropic&logoColor=d9b89a" alt="Claude Code" />
-  <img src="https://img.shields.io/badge/OpenAI_Codex-101b2d?style=flat-square&logo=openai&logoColor=ffffff" alt="OpenAI Codex" />
-  <img src="https://img.shields.io/badge/GitHub_Copilot-101b2d?style=flat-square&logo=githubcopilot&logoColor=ffffff" alt="GitHub Copilot" />
-  <img src="https://img.shields.io/badge/Cursor-101b2d?style=flat-square&logo=cursor&logoColor=ffffff" alt="Cursor" />
+  <a href="#"><img src="https://img.shields.io/badge/Claude_Code-101b2d?style=flat-square&logo=anthropic&logoColor=d9b89a" alt="Claude Code" /></a>
+  <a href="#"><img src="https://img.shields.io/badge/OpenAI_Codex-101b2d?style=flat-square&logo=openai&logoColor=ffffff" alt="OpenAI Codex" /></a>
+  <a href="#"><img src="https://img.shields.io/badge/GitHub_Copilot-101b2d?style=flat-square&logo=githubcopilot&logoColor=ffffff" alt="GitHub Copilot" /></a>
+  <a href="#"><img src="https://img.shields.io/badge/Cursor-101b2d?style=flat-square&logo=cursor&logoColor=ffffff" alt="Cursor" /></a>
 </p>
 
 ## GITHUB ACTIVITY
