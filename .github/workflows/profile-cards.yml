@@ -30,13 +30,13 @@ jobs:
 
       - name: Generate GitHub contribution graph
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.PROFILE_TOKEN || secrets.GITHUB_TOKEN }}
           PROFILE_USERNAME: jamesabr11
         run: node scripts/generate-contribution-graph.mjs jamesabr11 assets/profile-cards/contribution-graph.dark.svg
 
       - name: Generate programming languages card
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.PROFILE_TOKEN || secrets.GITHUB_TOKEN }}
         run: node scripts/generate-languages-card.mjs jamesabr11 assets/profile-cards/languages-dashboard.dark.svg
 
       - name: Commit generated profile cards
