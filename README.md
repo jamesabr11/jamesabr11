@@ -25,7 +25,7 @@
 
 Web application that checks employee mileage claims against WorkSafeBC travel policies and helps catch missing or inconsistent information before submission.
 
-### 02 / <ins><a href="https://github.com/jamesabr11/Brightlink-Scoreboard-Application">Sports Broadcast Graphics System</a></ins>
+### 02 / <ins><a href="https://github.com/jamesabr11/Football-Scoreboard-Application">Sports Broadcast Graphics System</a></ins>
 
 Browser-based basketball scoreboard with an operator control panel and synchronized public display for real-time game updates.
 
