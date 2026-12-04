@@ -112,9 +112,8 @@ weeks.forEach((week, col) => {
     const y = TOP + row * PITCH;
     const level = COLORS[day.contributionLevel] ? day.contributionLevel : "NONE";
     const count = Number(day.contributionCount) || 0;
-    const label = `${count} contribution${count === 1 ? "" : "s"} on ${day.date}`;
     cells.push(
-      `<rect x="${x}" y="${y}" width="${CELL}" height="${CELL}" rx="2" fill="${COLORS[level]}"><title>${esc(label)}</title></rect>`,
+      `<rect x="${x}" y="${y}" width="${CELL}" height="${CELL}" rx="2" fill="${COLORS[level]}"/>`,
     );
     if (row === 0 && date.getUTCMonth() !== lastMonth && date.getUTCDate() <= 7) {
       lastMonth = date.getUTCMonth();
@@ -143,6 +142,7 @@ const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${width} ${hei
 <title>GitHub contribution calendar for ${esc(login)}</title>
 <desc>${esc(`${total} contribution${plural} by ${login} in the past year.`)}</desc>
 <style>
+  * {cursor: default; pointer-events: none;}
   .t{font:600 16px -apple-system,"Segoe UI",Helvetica,Arial,sans-serif;fill:${COLORS.text}}
   .s{font:400 12px -apple-system,"Segoe UI",Helvetica,Arial,sans-serif;fill:${COLORS.muted}}
   .m,.d,.l{font:400 10px -apple-system,"Segoe UI",Helvetica,Arial,sans-serif;fill:${COLORS.muted}}

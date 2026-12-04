@@ -77,7 +77,7 @@ AI-powered voice assistant that handles incoming calls, gathers appointment deta
   <br />
   <img src="./assets/profile-cards/languages.dark.svg" width="100%" alt="Programming language breakdown across public GitHub repositories" />
   <br />
-  <img src="./assets/profile-cards/contribution-graph.dark.svg" width="100%" alt="GitHub contribution calendar for jamesabr11 over the past year" />
+  <a href="#github-activity-graph-static"><img src="./assets/profile-cards/contribution-graph.dark.svg" width="100%" alt="GitHub contribution calendar for jamesabr11 over the past year" /></a>
   <br />
   <img src="./assets/profile-cards/momentum.dark.svg" width="100%" alt="GitHub contribution activity over time" />
 </div>
