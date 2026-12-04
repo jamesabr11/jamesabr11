@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/gitskins-hero.svg" alt="GITSKINS — James Abramski engineering profile" width="100%" />
+  <a href="#github-activity-graph-static"><img src="./assets/gitskins-hero.svg" alt="GITSKINS — James Abramski engineering profile" width="100%" /></a>
 
   <h2>COMPUTER INFORMATION TECHNOLOGY · BCIT</h2>
     <a href="https://github.com/jamesabr11">
@@ -73,7 +73,7 @@ AI-powered voice assistant that handles incoming calls, gathers appointment deta
 ## GITHUB ACTIVITY
 
 <div align="center">
-  <img src="./assets/profile-cards/overview.dark.svg" width="100%" alt="GitHub profile overview statistics: contributions, stars, followers, and repositories" />
+  <a href="#github-activity-graph-static"><img src="./assets/profile-cards/overview.dark.svg" width="100%" alt="GitHub profile overview statistics: contributions, stars, followers, and repositories" /></a>
   <br />
   <!-- Programming languages card temporarily hidden. Re-enable by uncommenting:
   <img src="./assets/profile-cards/languages-dashboard.dark.svg" width="100%" alt="Programming languages across public GitHub repositories, by share of code" />
@@ -81,7 +81,7 @@ AI-powered voice assistant that handles incoming calls, gathers appointment deta
   <br />
   <a href="#github-activity-graph-static"><img src="./assets/profile-cards/contribution-graph.dark.svg" width="100%" alt="GitHub contribution calendar for jamesabr11 over the past year" /></a>
   <br />
-  <img src="./assets/profile-cards/momentum.dark.svg" width="100%" alt="GitHub contribution activity over time" />
+  <a href="#github-activity-graph-static"><img src="./assets/profile-cards/momentum.dark.svg" width="100%" alt="GitHub contribution activity over time" /></a>
 </div>
 
 ---
